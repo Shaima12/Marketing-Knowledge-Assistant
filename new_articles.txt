@@ -1,1 +1,2 @@
-NO_NEW_ARTICLES
+AI agent integrations: How to connect, sync, and monitor - https://blog.hubspot.com/marketing/ai-agent-integrations
+Keywords vs. prompts: Why they measure different things - https://blog.hubspot.com/marketing/keywords-vs-prompts
