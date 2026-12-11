@@ -1,1 +1,4 @@
-NO_NEW_ARTICLES
+What is query fan-out? A marketer's guide to how AI search picks sources - https://blog.hubspot.com/marketing/query-fan-out
+SMS marketing strategy: From consent to conversion [2026] - https://blog.hubspot.com/marketing/sms-marketing-strategy
+AI-driven bid optimization: What’s changing & tools to improve ROI - https://martech.org/ai-bid-optimization/
+Your job descriptions are an untapped marketing channel - https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/
